@@ -12,5 +12,6 @@
 <mapping class="com.example.studentdemo.Student"/>
 <mapping class="com.example.employeedemo.Employee"/>
 <mapping class="com.example.bookdemo.Book"/>
+<mapping class="com.example.fooddemo.Order"/>
 </session-factory>
 </hibernate-configuration>
