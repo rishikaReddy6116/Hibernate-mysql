@@ -23,8 +23,8 @@ public class EmployeeApp {
             dao.updateEmployee(fetchedEmp);
         }
         
-        System.out.println("\n--- Deleting Employee ---");
-        dao.deleteEmployee(1);
+//        System.out.println("\n--- Deleting Employee ---");
+//        dao.deleteEmployee(1);
         
 
         HibernateUtil.shutdown();
